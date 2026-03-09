@@ -119,3 +119,4 @@ The Power BI dashboard (`1_Ecommerce Business Dashboard/`) provides interactive 
 - Highlighted **top-performing regions** and **underperforming sub-categories** for strategic action.
 - Recommended targeted **discount strategies** to boost sales without hurting margins.
 - Assessed **shipment mode efficiency** and its impact on delivery time and customer satisfaction.
+# E-Commerce-Sales-Analysis
